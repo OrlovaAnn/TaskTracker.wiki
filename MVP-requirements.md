@@ -1,5 +1,6 @@
 ## MVP requirements
 Minimal Viable Version of the product should allow:
+
 1. Create new tasks
 2. Specify task name, description and estimate in preset units
 3. Edit task name, description and estimate
