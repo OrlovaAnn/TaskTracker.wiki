@@ -7,4 +7,4 @@ The project is intended to help people to plan their everyday life via creating 
 [Interface mock-ups](https://github.com/OrlovaAnn/TaskTracker/wiki/Interface-mock-ups)
 
 ## Requirements
-Place here a link to the project requirements
+[Project requirements](https://github.com/OrlovaAnn/TaskTracker/wiki/Project-requirements)
