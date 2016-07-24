@@ -5,3 +5,6 @@ The project is intended to help people to plan their everyday life via creating 
 
 ## Artifacts
 [Interface mock-ups](https://github.com/OrlovaAnn/TaskTracker/wiki/Interface-mock-ups)
+
+## Requirements
+Place here a link to the project requirements
